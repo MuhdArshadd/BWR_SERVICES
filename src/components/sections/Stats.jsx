@@ -57,10 +57,6 @@ const Stats = () => {
     { target: 7, label: 'Area Covered' },
   ];
 
-  const companies = [
-    "TEDOH MANAGEMENT SDN BHD"
-  ];
-
   return (
     <section className="pt-8 pb-4 bg-white overflow-hidden relative z-20">
       

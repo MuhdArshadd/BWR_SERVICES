@@ -8,7 +8,8 @@ const FloatingWhatsApp = () => {
       href={`https://wa.me/+60182122817?text=${encodeURIComponent(message)}`}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 flex items-center justify-center group"
+      aria-label="Contact BWR Services on WhatsApp"
+      className="fixed bottom-6 right-6 z-50 hidden rounded-full bg-[#25D366] p-4 text-white shadow-2xl transition-transform duration-300 hover:scale-110 sm:flex sm:items-center sm:justify-center"
     >
       <svg
         className="w-8 h-8"
